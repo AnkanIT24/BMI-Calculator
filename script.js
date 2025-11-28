@@ -54,4 +54,7 @@ function calculateBMI() {
   const maxWeight = convertFromKg(maxWeightKg, weightUnit).toFixed(1);
 
   rangeBox.textContent = `Healthy weight range for your height: ${minWeight} - ${maxWeight} ${weightUnit}`;
+  
+  
+  
 }
